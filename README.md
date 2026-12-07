@@ -47,7 +47,7 @@ Nominatim (OSM) bagus untuk mengubah titik GPS menjadi alamat, tapi untuk Indone
 
 ## Pasang
 
-Tanpa dependensi di luar Python 3.9+. Data (±700 KB) ikut di dalam paket.
+Tanpa dependensi di luar Python 3.10+. Data (±700 KB) ikut di dalam paket.
 
 ```bash
 pip install cuaca-bmkg
@@ -125,4 +125,4 @@ It also matches OpenStreetMap / Nominatim addresses to official Indonesian regio
 - `cuaca(lat, lng, user_agent)`: BMKG weather for a GPS point; `prakiraan_bmkg(code, user_agent)`: raw forecast for a village code.
 - `reverse(lat, lng, user_agent)`: GPS point to official region via Nominatim (rate-limited to 1 request/second; a real User-Agent is required).
 
-Pure Python 3.9+, no dependencies, 83,762 villages bundled (~700 KB). Village data: Kemendagri 2025 via cahyadsn/wilayah (MIT). MIT licensed.
+Pure Python 3.10+, no dependencies, 83,762 villages bundled (~700 KB). Village data: Kemendagri 2025 via cahyadsn/wilayah (MIT). MIT licensed.

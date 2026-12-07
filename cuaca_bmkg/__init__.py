@@ -7,7 +7,7 @@ Masalah yang diselesaikan:
   * 26 nama dipakai kabupaten DAN kota sekaligus (Bogor, Bekasi, Bima, Malang, ...).
 
 Data desa/kelurahan: Kepmendagri 2025 lewat github.com/cahyadsn/wilayah (MIT).
-Tanpa dependensi di luar pustaka standar Python 3.9+.
+Tanpa dependensi di luar pustaka standar Python 3.10+.
 """
 import csv, gzip, json, os, re, time, unicodedata, urllib.parse, urllib.request
 

@@ -9,7 +9,7 @@ description = "Prakiraan cuaca BMKG dari titik GPS + wilayah resmi Indonesia (de
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE", "NOTICE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "LOKKAL", email = "admin.lokkal@gmail.com" }]
 keywords = ["indonesia", "wilayah", "kemendagri", "openstreetmap", "nominatim", "geocoding", "desa", "kelurahan", "bmkg", "cuaca", "weather"]
 classifiers = [
