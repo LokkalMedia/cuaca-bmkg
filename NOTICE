@@ -1,0 +1,42 @@
+cuaca-bmkg
+Copyright (c) 2026 LOKKAL — MIT License (see LICENSE)
+
+This package bundles data derived from third-party sources:
+
+1. cuaca_bmkg/data/desa.csv.gz
+   Village/sub-district (desa/kelurahan), district, regency/city and province names and codes,
+   per Keputusan Menteri Dalam Negeri No. 300.2.2-2430 Tahun 2025.
+   Obtained from https://github.com/cahyadsn/wilayah (db/wilayah.sql), licensed under:
+
+     MIT License
+     Copyright (c) 2017-2025 Cahya DSN
+
+     Permission is hereby granted, free of charge, to any person obtaining a copy
+     of this software and associated documentation files (the "Software"), to deal
+     in the Software without restriction, including without limitation the rights
+     to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+     copies of the Software, and to permit persons to whom the Software is
+     furnished to do so, subject to the following conditions:
+
+     The above copyright notice and this permission notice shall be included in all
+     copies or substantial portions of the Software.
+
+     THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+     IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+     FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+     AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+     LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+     SOFTWARE.
+
+2. cuaca_bmkg/data/kab_resmi.json
+   Lists of names used only by a regency (kabupaten) or only by a city (kota),
+   derived from the same Kemendagri data.
+
+3. Weather forecasts returned by cuaca() / prakiraan_bmkg() are fetched at run time from
+   BMKG Data Prakiraan Cuaca Terbuka (https://data.bmkg.go.id/prakiraan-cuaca/). BMKG requires
+   applications to credit BMKG as the data source. No BMKG data is bundled in this package.
+
+4. Results of reverse() come from OpenStreetMap via Nominatim:
+   © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright
+   This package does not bundle OpenStreetMap data.
