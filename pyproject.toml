@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,22 +7,25 @@ name = "cuaca-bmkg"
 version = "0.1.0"
 description = "Prakiraan cuaca BMKG dari titik GPS + wilayah resmi Indonesia (desa, kecamatan, kab/kota, kode Kemendagri)"
 readme = "README.md"
-license = { text = "MIT" }
-requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.9"
 authors = [{ name = "LOKKAL", email = "admin.lokkal@gmail.com" }]
 keywords = ["indonesia", "wilayah", "kemendagri", "openstreetmap", "nominatim", "geocoding", "desa", "kelurahan", "bmkg", "cuaca", "weather"]
 classifiers = [
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Natural Language :: Indonesian",
   "Topic :: Scientific/Engineering :: GIS",
 ]
 
 [project.urls]
-Homepage = "https://lokkal.id"
+Homepage = "https://github.com/LokkalMedia/cuaca-bmkg"
+Source = "https://github.com/LokkalMedia/cuaca-bmkg"
+Issues = "https://github.com/LokkalMedia/cuaca-bmkg/issues"
+"Dibuat oleh LOKKAL" = "https://lokkal.id"
 
-[tool.setuptools]
-packages = ["cuaca_bmkg"]
+[tool.setuptools.packages.find]
+include = ["cuaca_bmkg*"]
 
 [tool.setuptools.package-data]
 cuaca_bmkg = ["data/*.csv.gz", "data/*.json"]

@@ -1,0 +1,37 @@
+# Terbit ke PyPI setiap kali sebuah Release diterbitkan di GitHub.
+# Memakai Trusted Publishing PyPI: tidak ada token atau kata sandi yang disimpan di repo.
+# Syarat sekali saja: daftarkan repo ini sebagai "trusted publisher" di akun PyPI
+# (owner LokkalMedia, repo cuaca-bmkg, workflow terbit-pypi.yml, environment pypi).
+name: terbit-pypi
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  bangun:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover tests
+      - run: python -m pip install build && python -m build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  terbit:
+    needs: bangun
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
